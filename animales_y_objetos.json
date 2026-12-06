@@ -1,0 +1,63 @@
+[
+  "¿Es un animal?",
+  [
+    "¿Vive en el agua?",
+    [
+      "¿Es un mamífero?",
+      [
+        "delfín"
+      ],
+      [
+        "¿Tiene tentáculos?",
+        [
+          "pulpo"
+        ],
+        [
+          "tiburón"
+        ]
+      ]
+    ],
+    [
+      "¿Puede volar?",
+      [
+        "¿Es un ave de presa?",
+        [
+          "águila"
+        ],
+        [
+          "loro"
+        ]
+      ],
+      [
+        "¿Maúlla?",
+        [
+          "gato"
+        ],
+        [
+          "¿Tiene trompa?",
+          [
+            "elefante"
+          ],
+          [
+            "¿Tiene el cuello muy largo?",
+            [
+              "jirafa"
+            ],
+            [
+              "perro"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  [
+    "¿Sirve para transportarse?",
+    [
+      "carro"
+    ],
+    [
+      "computadora"
+    ]
+  ]
+]

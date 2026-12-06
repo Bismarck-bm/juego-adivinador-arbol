@@ -1,0 +1,63 @@
+[
+  "¿Es dulce?",
+  [
+    "¿Es frío?",
+    [
+      "helado"
+    ],
+    [
+      "¿Es una fruta?",
+      [
+        "¿Es amarilla?",
+        [
+          "banano"
+        ],
+        [
+          "fresa"
+        ]
+      ],
+      [
+        "¿Lleva chocolate?",
+        [
+          "brownie"
+        ],
+        [
+          "pastel de tres leches"
+        ]
+      ]
+    ]
+  ],
+  [
+    "¿Es una bebida?",
+    [
+      "¿Es caliente?",
+      [
+        "café"
+      ],
+      [
+        "limonada"
+      ]
+    ],
+    [
+      "¿Lleva carne?",
+      [
+        "¿Va en pan?",
+        [
+          "hamburguesa"
+        ],
+        [
+          "casado"
+        ]
+      ],
+      [
+        "¿Es de origen italiano?",
+        [
+          "pizza"
+        ],
+        [
+          "gallo pinto"
+        ]
+      ]
+    ]
+  ]
+]

@@ -1,0 +1,63 @@
+[
+  "¿Es una ciudad?",
+  [
+    "¿Está en Europa?",
+    [
+      "¿Es la capital de Francia?",
+      [
+        "París"
+      ],
+      [
+        "¿Tiene un coliseo famoso?",
+        [
+          "Roma"
+        ],
+        [
+          "Madrid"
+        ]
+      ]
+    ],
+    [
+      "¿Está en Costa Rica?",
+      [
+        "San José"
+      ],
+      [
+        "¿Tiene la Estatua de la Libertad?",
+        [
+          "Nueva York"
+        ],
+        [
+          "Ciudad de México"
+        ]
+      ]
+    ]
+  ],
+  [
+    "¿Es natural?",
+    [
+      "¿Es muy alto?",
+      [
+        "monte Everest"
+      ],
+      [
+        "¿Es agua salada?",
+        [
+          "océano Pacífico"
+        ],
+        [
+          "río Amazonas"
+        ]
+      ]
+    ],
+    [
+      "¿Está en Egipto?",
+      [
+        "pirámides de Egipto"
+      ],
+      [
+        "Gran Muralla China"
+      ]
+    ]
+  ]
+]

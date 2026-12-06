@@ -1,0 +1,63 @@
+[
+  "¿Se juega con pelota?",
+  [
+    "¿Es en equipo?",
+    [
+      "¿Se juega con los pies?",
+      [
+        "fútbol"
+      ],
+      [
+        "¿Hay una red en medio?",
+        [
+          "voleibol"
+        ],
+        [
+          "¿Se encesta?",
+          [
+            "baloncesto"
+          ],
+          [
+            "béisbol"
+          ]
+        ]
+      ]
+    ],
+    [
+      "¿Se usa raqueta?",
+      [
+        "tenis"
+      ],
+      [
+        "golf"
+      ]
+    ]
+  ],
+  [
+    "¿Se practica en el agua?",
+    [
+      "natación"
+    ],
+    [
+      "¿Se usan guantes?",
+      [
+        "boxeo"
+      ],
+      [
+        "¿Se usa bicicleta?",
+        [
+          "ciclismo"
+        ],
+        [
+          "¿Se corre?",
+          [
+            "atletismo"
+          ],
+          [
+            "gimnasia"
+          ]
+        ]
+      ]
+    ]
+  ]
+]
